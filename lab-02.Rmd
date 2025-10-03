@@ -18,7 +18,7 @@ library(readxl)
 ```{r load-data, message = FALSE}
 # Member 2 (pair 1) write code to load File 1 data here:
 
-data1 <- read_csv2("data/per-capita-ocean-plastic-waste.txt")
+data1 <- read_csv("data/mismanaged-plastic-waste-per-capita.csv")
 
 # Member 4 (pair 2) write code to load File 2 data here:
 
@@ -89,7 +89,7 @@ plastic_data_all %>%
   arrange(desc(n))
 
 ```
-
+#Africa
 
 
 ### Ex 2.
@@ -97,9 +97,11 @@ plastic_data_all %>%
 ```{r Ex2, message = FALSE}
 # Write your code here to answer exercise 2
 
-total_mismanaged_plastic <- 
-  plastic_data_all %>% 
-  mutate(mismanaged_plastic_ocean.x * population)
+plastic_data_all %>% 
+  mutate(total_mismanage_plastic
+         = mismanaged_plastic * population)
+plastic_data_all %>% 
+mean(mismanaged_plastic * population, na.rm = TRUE)
 
 ```
 
